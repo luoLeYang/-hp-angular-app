@@ -1,0 +1,32 @@
+/* Robin - DynamicFormQuestion component styles */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field label {
+  font-weight: 600;
+  color: #ffd166;
+  font-size: 0.9rem;
+}
+
+.form-field input,
+.form-field select {
+  border-radius: 8px;
+  border: 1px solid #d6c39a;
+  padding: 10px 12px;
+  background: #fff8e7;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 0.95rem;
+}
+
+.form-field select {
+  cursor: pointer;
+}
+
+.error-msg {
+  color: #ffb4a2;
+  font-size: 0.82rem;
+}

@@ -1,0 +1,26 @@
+<!-- Robin - DynamicForm template: loops over questions and renders each via DynamicFormQuestion -->
+<section class="card dynamic-form-card">
+  <h2>Hogwarts Enrollment Form</h2>
+  <p>Please fill out the form below to enroll at Hogwarts.</p>
+
+  <form (ngSubmit)="onSubmit()" [formGroup]="form">
+
+    <div *ngFor="let question of questions" class="form-row">
+      <app-dynamic-form-question
+        [question]="question"
+        [form]="form"
+      ></app-dynamic-form-question>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" [disabled]="!form.valid">Submit</button>
+      <button type="button" (click)="onReset()">Reset</button>
+    </div>
+
+  </form>
+
+  <div *ngIf="payLoad" class="form-result">
+    <strong>Form submitted!</strong>
+    <pre>{{ payLoad }}</pre>
+  </div>
+</section>

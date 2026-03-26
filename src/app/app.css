@@ -1,0 +1,158 @@
+:host {
+	display: block;
+	min-height: 100vh;
+}
+
+.page {
+	min-height: 100vh;
+	padding: 32px 16px;
+	background: radial-gradient(circle at top, #5d1f1f 0%, #120d1d 55%, #07060f 100%);
+}
+
+.card {
+	max-width: 760px;
+	margin: 0 auto;
+	text-align: center;
+	border-radius: 16px;
+	padding: 24px;
+	background: rgba(10, 9, 19, 0.75);
+	color: #f5e9cf;
+	border: 1px solid rgba(245, 233, 207, 0.25);
+	box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+}
+
+h1 {
+	margin: 0 0 8px;
+}
+
+.student {
+	color: #ffd166;
+	font-weight: 700;
+}
+
+img {
+	width: 100%;
+	border-radius: 12px;
+	margin: 16px 0;
+	border: 1px solid rgba(245, 233, 207, 0.35);
+}
+
+.controls {
+	display: flex;
+	gap: 8px;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+input {
+	min-width: 230px;
+	border-radius: 8px;
+	border: 1px solid #d6c39a;
+	padding: 10px 12px;
+	background: #fff8e7;
+}
+
+button {
+	border: 1px solid #ffd166;
+	background: #8b3e2f;
+	color: #fff4db;
+	border-radius: 8px;
+	padding: 10px 16px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #a64b37;
+}
+
+h2 {
+	color: #ffd166;
+}
+
+.error {
+	color: #ffb4a2;
+}
+
+/* Robin - Part 3: Dynamic Form styles */
+.dynamic-form-card {
+	margin-top: 28px;
+	text-align: left;
+}
+
+.dynamic-form-card h2 {
+	text-align: center;
+	margin-bottom: 6px;
+}
+
+.dynamic-form-card p {
+	text-align: center;
+	margin-bottom: 18px;
+	color: #d6c39a;
+}
+
+.form-row {
+	margin-bottom: 16px;
+}
+
+.form-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.form-field label {
+	font-weight: 600;
+	color: #ffd166;
+	font-size: 0.9rem;
+}
+
+.form-field input,
+.form-field select {
+	border-radius: 8px;
+	border: 1px solid #d6c39a;
+	padding: 10px 12px;
+	background: #fff8e7;
+	width: 100%;
+	box-sizing: border-box;
+	font-size: 0.95rem;
+}
+
+.form-field select {
+	cursor: pointer;
+}
+
+.error-msg {
+	color: #ffb4a2;
+	font-size: 0.82rem;
+}
+
+.form-actions {
+	display: flex;
+	gap: 10px;
+	justify-content: center;
+	margin-top: 20px;
+}
+
+.form-actions button[type='submit']:disabled {
+	background: #555;
+	border-color: #777;
+	color: #aaa;
+	cursor: not-allowed;
+}
+
+.form-result {
+	margin-top: 20px;
+	background: rgba(255, 255, 255, 0.05);
+	border: 1px solid rgba(245, 233, 207, 0.2);
+	border-radius: 10px;
+	padding: 14px;
+	color: #d6c39a;
+}
+
+.form-result pre {
+	margin: 8px 0 0;
+	white-space: pre-wrap;
+	word-break: break-all;
+	font-size: 0.85rem;
+}
+

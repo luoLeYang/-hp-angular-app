@@ -1,0 +1,74 @@
+/* Robin - DynamicForm component styles */
+:host {
+  display: block;
+  max-width: 760px;
+  margin: 28px auto 0;
+}
+
+.dynamic-form-card {
+  border-radius: 16px;
+  padding: 24px;
+  background: rgba(10, 9, 19, 0.75);
+  color: #f5e9cf;
+  border: 1px solid rgba(245, 233, 207, 0.25);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+}
+
+.dynamic-form-card h2 {
+  text-align: center;
+  margin: 0 0 6px;
+  color: #ffd166;
+}
+
+.dynamic-form-card > p {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #d6c39a;
+}
+
+.form-row {
+  margin-bottom: 16px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+button {
+  border: 1px solid #ffd166;
+  background: #8b3e2f;
+  color: #fff4db;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #a64b37;
+}
+
+button[type='submit']:disabled {
+  background: #555;
+  border-color: #777;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.form-result {
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(245, 233, 207, 0.2);
+  border-radius: 10px;
+  padding: 14px;
+  color: #d6c39a;
+}
+
+.form-result pre {
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-size: 0.85rem;
+}
